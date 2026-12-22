@@ -47,7 +47,7 @@ function App(props) {
   const UserID = localStorage.getItem("userID");
   const [favoriteSeries, setFavoriteSeries] = useRecoilState(_favoriteSeries);
   const baseUrl =
-    process.env.NODE_ENV === "development"
+    import.meta.env.DEV
       ? ""
       : "/TamirBanay-movies-app-frontend--live";
 
